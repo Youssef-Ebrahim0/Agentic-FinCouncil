@@ -1,0 +1,41 @@
+[
+  {
+    "id": "DOA-001",
+    "topic": "Delegation of Authority (DoA) Thresholds",
+    "rule": "Approval tier depends on total proposal cost",
+    "clauses": [
+      "Tier 1 (Department Manager): proposals up to $25,000.",
+      "Tier 2 (Chief Financial Officer): proposals up to $100,000.",
+      "Tier 3 (CEO / Investment Committee): proposals above $100,000."
+    ]
+  },
+  {
+    "id": "FIN-001",
+    "topic": "Financial Viability Requirements",
+    "rule": "Proposals must meet minimum ROI and payback thresholds",
+    "clauses": [
+      "Minimum ROI target is 20%.",
+      "Maximum acceptable payback period is 24 months.",
+      "NPV must be calculated using a 10% default discount rate."
+    ]
+  },
+  {
+    "id": "RISK-001",
+    "topic": "High Risk Vendor and Compliance Escalation",
+    "rule": "High-risk or unverified vendors require escalation",
+    "clauses": [
+      "Any proposal assessed as high risk requires human signoff.",
+      "Rejected or escalated decisions require human review.",
+      "Unverified external AI or trading signal vendors must undergo compliance due diligence."
+    ]
+  },
+  {
+    "id": "REG-001",
+    "topic": "Regulatory Compliance (CSRD, IFRS S2, GHG)",
+    "rule": "Sustainability and financial reporting platforms must comply with CSRD and IFRS S2",
+    "clauses": [
+      "Scope 1-3 GHG data collection tools must support CSRD and IFRS S2 reporting.",
+      "Vendors handling financial or sustainability data must have documented compliance controls."
+    ]
+  }
+]

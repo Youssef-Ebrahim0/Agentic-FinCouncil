@@ -1,0 +1,17 @@
+# Python 3.11+
+
+# LangChain and LangGraph agent orchestration
+langchain>=1.0
+langchain-core>=1.0
+langchain-groq>=1.0
+langgraph-supervisor>=0.0.27
+
+# Data models and environment settings
+pydantic>=2.7
+pydantic-settings>=2.2
+
+# Web search
+ddgs>=9.0
+
+# LangSmith tracing
+langsmith>=0.3
